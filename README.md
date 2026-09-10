@@ -1,9 +1,14 @@
 # WA Booster
 
-- Rebranding ID: 68fa2bc6c94350869e396401
-- User ID: 68ef4513a514a2dc741796a4
-- App name: WA Booster
-- Product name: Button Sender
+WA Booster by Explosoft International S/B.
 
-App logo: https://api.digibulkmarketing.com/media/uploads/image/52ab8316-b8af-435c-b945-70e4348b67a9.png
-![App Logo](https://api.digibulkmarketing.com/media/uploads/image/52ab8316-b8af-435c-b945-70e4348b67a9.png)
+## Installation
+
+### Windows
+1. Download the latest **`.exe`** installer from the [Releases page](https://github.com/digi-bulk-marketing/68fa2bc6c94350869e396401/releases/latest).
+2. Run the installer and follow the prompts.
+3. Launch **WA Booster** from the Start menu.
+
+## Updates
+
+Download the newest installer from the [Releases page](https://github.com/digi-bulk-marketing/68fa2bc6c94350869e396401/releases/latest) and reinstall.
